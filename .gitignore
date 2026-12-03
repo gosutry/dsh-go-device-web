@@ -1,0 +1,5 @@
+node_modules/
+run/
+*.log
+*.tgz
+.DS_Store

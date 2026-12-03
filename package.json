@@ -1,0 +1,104 @@
+{
+  "name": "dsh-go-device-web",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <1.0.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "真机网页版",
+      "en": "On-device web"
+    },
+    "icon": "globe",
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "toggle-capsule",
+          "label": {
+            "zh": "开关网页",
+            "en": "Web"
+          },
+          "icon": "globe"
+        }
+      ],
+      "composer.tools": [
+        {
+          "id": "toggle-tool",
+          "label": {
+            "zh": "开关网页",
+            "en": "Web"
+          },
+          "icon": "globe"
+        }
+      ],
+      "message.actions": [
+        {
+          "id": "toggle-menu",
+          "label": {
+            "zh": "开关网页",
+            "en": "Web"
+          },
+          "icon": "globe"
+        }
+      ],
+      "composer.strip": [
+        {
+          "id": "info-strip",
+          "icon": "globe",
+          "text": {
+            "zh": "网页 已停",
+            "en": "Web off"
+          },
+          "panel": "p-chat"
+        }
+      ],
+      "panels": [
+        {
+          "id": "p-chat",
+          "title": {
+            "zh": "真机网页版·信息",
+            "en": "On-device info"
+          },
+          "icon": "globe",
+          "placement": [
+            "chat.panel"
+          ],
+          "presentation": "sheet"
+        }
+      ],
+      "session.actions": [
+        {
+          "id": "info-action",
+          "label": {
+            "zh": "显示信息",
+            "en": "Show info"
+          },
+          "icon": "info"
+        },
+        {
+          "id": "toggle-action",
+          "label": {
+            "zh": "开关网页",
+            "en": "Web"
+          },
+          "icon": "globe"
+        }
+      ]
+    }
+  },
+  "description": "真机网页版：在手机上另起一个 dsh web（只绑回环，不带 App 侧的 patch 叠加层），端口从 3081 起自适应，并提供免鉴权 https/明文入口，App 内一键开关。",
+  "license": "MIT",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ]
+}

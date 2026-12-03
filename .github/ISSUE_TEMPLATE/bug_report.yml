@@ -1,0 +1,25 @@
+name: 问题反馈
+description: 报告插件在 dsh-go App 里不工作、或网页打不开
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先看 README 的常见问题。**不要**贴 token、cookie 或 `run/` 目录内容。
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 现象、报错文案、以及你期望的结果
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: 1. 点胶囊… 2. 状态条… 3. 浏览器打开…
+  - type: input
+    id: env
+    attributes:
+      label: 环境
+      placeholder: dsh-go 版本 / dsh 引擎版本 / 手机型号
